@@ -1,111 +1,194 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-Hant">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>蔡迪生｜一頁式履歷</title>
     <link rel="stylesheet" href="styles.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    />
   </head>
   <body>
-    <div class="profile">
-     <span class="profile-img"> <span><img src="./line_188716030462321.jpg" alt=""></span> </span>
-      <h3 class="name">蔡迪生 Dickson-Chai</h3>
-      <p class="text-color">前端工程師 Fronted Developr</p>
-      <div class="social">
-        <a href="https://github.com/dicksonchai98"><i class="bi bi-github"></i></a></i
-        ><a href="mailto:chaichaidickson@gmail.com"> <i class="bi bi-envelope"></i></a
-        ><a href="https://line.me/ti/p/pDLvcdmI7E"> <i class="bi bi-line"></i> </a>
-      </div>
-      <div class="experiences">
+    <main class="resume-page">
+      <header class="header">
         <div>
-          <p>1Y+</p>
-          <p class="text-color">工作經驗</p>
+          <h1>蔡迪生 CHAI DIK SHENG</h1>
+          <p class="role">軟體工程師｜Frontend / Fullstack</p>
         </div>
-        <div>
-          <p>2+</p>
-          <p class="text-color">完成專案</p>
+        <div class="contact">
+          <p>男｜27 歲｜馬來西亞籍（在台）</p>
+          <p>手機：0987-504-961</p>
+          <p>Email：chaichaidickson@gmail.com</p>
+          <p>地址：台北市南港區</p>
         </div>
-        <div>
-          <p>25Y</p>
-          <p class="text-color">目前年紀</p>
-        </div>
-      </div>
-    </div>
+      </header>
 
-    <div class="btn">
-      <button onclick="openTab('experience')">經歷</button>
-      <button onclick="openTab('portfolio')">作品集</button>
-      <button onclick="openTab('skills')">技能</button>
-      <button><a href='https://drive.google.com/file/d/1f7-h1HOk3gM0GfC7cE5rmpZwle980gZ0/view?usp=sharing'><i class="bi bi-box-arrow-up-right"></i>履歷</a></button>
+      <section>
+        <h2>總結</h2>
+        <p class="summary-text">
+          我畢業於國立暨南國際大學財務金融學系，具備金融市場實務背景與系統開發經驗，曾任期貨業務主任，熟悉交易流程、風險控管與券商業務場景；轉任軟體工程師後，參與過券商內部系統開發與維護，實際參與功能模組建置、權限流程設計、資料串接與系統優化。技術上可獨立完成前後端開發，包含
+          React / FastAPI 架構、API
+          設計、資料庫操作與部署流程，能以金融業務理解結合工程落地能力，支援券商場景下的穩定交付與持續迭代。
+        </p>
+      </section>
 
-    </div>
+      <section>
+        <h2>工作經歷</h2>
+        <article>
+          <div class="item-head">
+            <h3>光曜町數位行銷有限公司｜軟體工程師</h3>
+            <span>2024/07 - 2025/12</span>
+          </div>
+          <ul>
+            <li>
+              券商內部系統前後端開發與維護，參與功能模組建置、權限流程設計、資料處理串接、後台管理系統開發與既有系統優化。
+            </li>
+            <li>
+              公司內部管理系統開發與維護，包含打卡/出勤管理流程數位化、功能優化與日常營運支援。
+            </li>
+            <li>
+              品牌官方網站、形象網站與活動網站開發及重構，負責前端切版、互動效果實作、跨裝置相容性優化與網站效能提升。
+            </li>
+            <li>
+              行銷活動頁面與互動網站開發，具備檔期專案快速交付、活動流程整合及行動裝置體驗優化經驗。
+            </li>
+            <li>
+              公司內部產品平台前後端開發與維護，參與功能迭代、API
+              串接、資料庫操作與系統穩定性優化。
+            </li>
+          </ul>
+        </article>
+        <article>
+          <div class="item-head">
+            <h3>統一期貨股份有限公司｜期貨業務主任</h3>
+            <span>2022/01 - 2023/10</span>
+          </div>
+          <ul>
+            <li>
+              負責期貨商品推廣與銷售，依據客戶需求提供合適的交易策略與產品建議，提升客戶開發與成交成效。
+            </li>
+            <li>
+              協助客戶掌握市場趨勢、商品特性與投資風險，提供即時市場資訊與專業諮詢服務。
+            </li>
+            <li>
+              執行客戶開戶、資料審核與帳務流程，確保申請程序完整且符合內部規範。
+            </li>
+            <li>
+              負責客戶委託下單、交易執行與後續追蹤，維持交易流程準確與順暢。
+            </li>
+            <li>
+              進行部位風險控管與保證金追蹤，協助客戶管理交易風險並降低異常狀況發生。
+            </li>
+            <li>
+              維繫既有客戶關係並開發潛在客戶，提升客戶滿意度與長期合作關係。
+            </li>
+            <li>
+              協助培訓與帶領新人，分享產品知識、業務流程與實務經驗，加速新人上手與團隊整體效率提升。
+            </li>
+          </ul>
+        </article>
+      </section>
 
-    <div id="experience" class="tabcontent active">
-      <h3><i class="bi bi-mortarboard text-color"></i></i>學經歷</h3>
-      <div class="experience-content">
-          <div class="step"><span></span><span></span><span></span><span></span><span></span></div>
-          <div class="step-content">
-            <div><h3>自學前端</h3><p class="text-color">vue.js</p>
-                <p class="text-color">11.2023-現在</p></div>
-              <div><h3>統一期貨</h3><p class="text-color">期貨業務員</p>
-              <p class="text-color">01.2022-10.2023</p></div>
-          <div><h3>國立暨南國際大學</h3>
-          <p class="text-color">財務金融學系</p><p class="text-color">2017-2021</p></div></div>
-             </div>
-      </div>
+      <section>
+        <h2>專案</h2>
+        <article>
+          <div class="item-head">
+            <h3>即時籌碼看盤系統（個人專案）</h3>
+            <span>2026/02 - 進行中</span>
+          </div>
+          <ul>
+            <li>
+              開發台指即時監控儀表板，採用 React SPA + FastAPI 模組化單體架構。
+            </li>
+            <li>
+              建立標準即時資料管線（Ingestion → Stream Process → DB Sink → Data
+              Serving）。
+            </li>
+            <li>實作快照與推播機制（PostgreSQL/Redis 雙寫）。</li>
+            <li>建置 SSE 推播服務，支援前端每秒更新市場監控數據。</li>
+            <li>落實 JWT + RBAC，完成前端路由守衛與後端 API 權限控管。</li>
+            <li>
+              完成訂閱 MVP（訂閱意圖、mock webhook、會員啟用與存取控制）。
+            </li>
+            <li>
+              強化可靠性與安全性（retry/ack、連線隔離、audit
+              trail）並建立多層測試。
+            </li>
+            <li>導入 Docker 一鍵啟動、AWS 部署與 CI/CD 自動化交付流程。</li>
+            <li>
+              整合自架 Ollama + Qwen LLM 推論服務，自動生成高一致性的 AI
+              盤後籌碼分析報告。
+            </li>
+          </ul>
+        </article>
+        <article>
+          <div class="item-head">
+            <h3>讀書社群（個人專案）</h3>
+            <span>2024/04 - 2024/05</span>
+          </div>
+          <ul>
+            <li>以 Nuxt 開發全端專案，完成前後端整合與模組化架構設計。</li>
+            <li>
+              使用 Nuxt Server 建立 API，實作業務邏輯、資料存取與統一錯誤處理。
+            </li>
+            <li>
+              採用 Firestore 設計資料模型與 CRUD 流程，完成核心資料持久化。
+            </li>
+            <li>導入 JWT 驗證與授權，實作登入流程與受保護 API 存取控制。</li>
+            <li>
+              以 SCSS 實作設計稿並統一元件樣式，維持介面一致性與可維護性。
+            </li>
+            <li>
+              透過 Bundle 分析與 Lazy Loading 優化載入效能，並以 Postman 驗證
+              API 品質。
+            </li>
+          </ul>
+        </article>
+        <article>
+          <div class="item-head">
+            <h3>食品電商平台（個人專案）</h3>
+            <span>2024/03 - 2024/04</span>
+          </div>
+          <ul>
+            <li>以 Vite 建立前端開發環境，提升專案初始化與開發啟動效率。</li>
+            <li>採用 Vue 開發核心功能，建立可維護的元件化前端架構。</li>
+            <li>整合 Firebase Auth，完成註冊、登入與基礎身分驗證流程。</li>
+            <li>
+              使用 Local Storage 保存購物車狀態，支援使用者離站後資料保留。
+            </li>
+            <li>導入 Pinia 進行全域狀態管理，實現跨元件資料與行為共享。</li>
+            <li>
+              使用 Figma 完成介面設計與原型規劃，對齊產品體驗與視覺一致性。
+            </li>
+          </ul>
+        </article>
+      </section>
 
-    <div id="portfolio" class="tabcontent">
-        <div class="portfolio">
-            
-            <div class="img"><img src="./Screenshot 2024-03-25 013751.png" alt=""></div>  
-              <div>
-                  <div class="portfolio-content"> <p class="text-color">個人專案</p>
-                              <h3>VILLAGE PARK</h3>
-                              <P>為了實現功能完善的網頁，我選擇了電商平台作為我的第一個專案。專案中使用了Bootstrap的格線系統進行設計，並利用Vite建構工具搭建了環境。為提供更好的用戶體驗，使用了vue-router實現頁面之間的切換邏輯，並利用導航守衛阻止未登入用戶訪問其他頁面。在資料管理方面，使用了props和emit進行父子傳遞，並使用pinia進行扁平化共享資料和功能的部分。此外，用戶的購物車數據通過local storage保存，並使用firebase實現用戶驗證。在專案中也導入一些plugin功能來處理過場效果和輪播功能。為了使專案得到更好的維護，功能被拆分成單一組件進行管理，使用vite打包工具將專案壓縮並上傳到GitHub進行管理和展示。</P>
-                              <a href="https://github.com/dicksonchai98/villagepark"><button><i class="bi bi-github"></i>github</button></a><a href="https://dicksonchai98.github.io/villagepark-project/#/"><button><i class="bi bi-box-arrow-up-right"></i>demo</button>
-                              </a>
-                              </div>
-              </div>
-                </div>
-                <div class="portfolio">
-            
-                  <div class="img"><img src="./Screenshot 2024-04-03 101524.png" alt=""></div>  
-                    <div>
-                        <div class="portfolio-content"> <p class="text-color">團隊專案</p>
-                                    <h3>HELP U FOCUS（開發中）</h3>
-                                    <P>此專案的目的為積累團隊協作的開發經驗，團隊成員包括後端、前端和UI設計師。我在團隊中負責前端開發和專案管理，通過撰寫專案規格書與後端溝通API的設計。為了方便管理，我們採用了nuxt框架。在團隊協作方面，我們使用Git/GitHub進行管理。為了提高CSS撰寫效率，我們引入SCSS預處理器。為了提高CSS撰寫效率，我們引入了SCSS預處理器。由於前後端作業分離，我學會使用mock API進行測試。後端加入後，數據存儲在data base中，API串接採用了async/await，資料提取則使用http method進行請求。此外，為了模擬職場安全性的處理，在請求時將bearer token添加到header進行驗證，並將token保存在記憶體中，在用戶離開網頁後銷毀，以提高安全性。</P>
-                                    <a href="https://github.com/dicksonchai98/villagepark"><button><i class="bi bi-github"></i>github</button></a>
-                                    </div>
-                    </div>
-                      </div>
-        </div>
+      <section>
+        <h2>技術能力</h2>
+        <h3>Frontend</h3>
+        <p>
+          HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js, Tailwind,
+          Bootstrap, RWD
+        </p>
+        <h3>Backend</h3>
+        <p>
+          Python, FastAPI, RESTful API, JWT/Session, Middleware, Queue Worker,
+          Microservices
+        </p>
+        <h3>DevOps & Tools</h3>
+        <p>
+          AWS (EC2/S3/RDS/CloudFront), Docker, CI/CD (GitHub Actions), Nginx,
+          Git, Postman, Swagger
+        </p>
+      </section>
 
-    <div id="skills" class="tabcontent">
-      <h3>前端開發</h3>
-      <div class="skill-content">
-          <ul><li><i class="bi bi-check2-circle"></i>html</li>
-          <li><i class="bi bi-check2-circle"></i>css</li>
-          <li><i class="bi bi-check2-circle"></i>javascript</li>
-          <li><i class="bi bi-check2-circle"></i>vue.js</li>
-          <li><i class="bi bi-check2-circle"></i>nuxt.js</li>
-          <li><i class="bi bi-check2-circle"></i>scss</li>
-          <li><i class="bi bi-check2-circle"></i>bootstrap</li>
-          <li><i class="bi bi-check2-circle"></i>typescript</li></ul>
-      </div>
-      <h3>其他</h3>
-      <div class="skill-content">
-          <ul><li><i class="bi bi-check2-circle"></i>figma</li>
-          <li><i class="bi bi-check2-circle"></i>adobe illus</li>
-          <li><i class="bi bi-check2-circle"></i>github\git</li>
- 
-
-      <li><i class="bi bi-check2-circle"></i>vite</li>
-      <li><i class="bi bi-check2-circle"></i>firebase</li></ul>
-    </div>
-    <script src="myresume.js"></script>
+      <section>
+        <h2>教育</h2>
+        <p>國立暨南國際大學｜財務金融學系（2017/09 - 2021/06）</p>
+        <h3 class="cert-title">證照</h3>
+        <p>
+          期貨商業務員、證券商業務員、投信投顧業務員、信託業務專業測驗（信託法規乙科）、金融市場常識與職業道德
+        </p>
+      </section>
+    </main>
   </body>
 </html>
